@@ -1,2 +1,2 @@
-# portfolio-fresh
+# portfolio
 Design portfolio of Tanmay Gautam
